@@ -6,8 +6,21 @@
         {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
             Console.WriteLine("Veselé Vánoce!");
-            Console.WriteLine("Co Jezisek nadeli?");
             List<string> darky = new List<string>();
+            Console.WriteLine("Co Jezisek nadeli?");
+            string text = "9";
+            while (text  != "")
+            {
+                text = Console.ReadLine();
+                darky.Add(text);
+            }
+            foreach(string darek in darky)
+            {
+                Console.WriteLine(darek);
+            }
+    
+         
+
 
         }
     }
