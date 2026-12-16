@@ -12,11 +12,16 @@
             while (text  != "")
             {
                 text = Console.ReadLine();
-                darky.Add(text);
+                if (text != "")
+                {
+                    darky.Add(text);
+                }
             }
+            int counter = 1;
             foreach(string darek in darky)
             {
-                Console.WriteLine(darek);
+                Console.WriteLine(counter + ". " + darek);
+                counter++;
             }
     
          
