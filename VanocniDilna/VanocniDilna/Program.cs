@@ -23,6 +23,7 @@
                 Console.WriteLine(counter + ". " + darek);
                 counter++;
             }
+            Console.WriteLine("Celkovy pocet darku: " + darky.Capacity);
     
          
 
